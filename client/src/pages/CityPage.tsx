@@ -6,6 +6,7 @@ import SEOHead, { businessWithFaqGraph } from "@/components/SEOHead";
 import LeadForm from "@/components/LeadForm";
 import { getCityBySlug } from "@/data/locations";
 import { getCityPageContent } from "@/data/cityPages";
+import LinkedText from "@/components/LinkedText";
 
 const PHONE = "(929) 356-5144";
 const PHONE_HREF = "tel:+19293565144";
@@ -121,7 +122,9 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
                   <h2 className="text-[#1a3d1a] font-black text-3xl mb-6">{section.heading}</h2>
                   <div className="text-gray-600 leading-relaxed space-y-4">
                     {section.paragraphs.map((p) => (
-                      <p key={p.slice(0, 48)}>{p}</p>
+                      <p key={p.slice(0, 48)}>
+                        <LinkedText text={p} />
+                      </p>
                     ))}
                   </div>
                 </div>
@@ -165,6 +168,24 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
               <p>
                 Whether you're facing foreclosure, going through a divorce, dealing with an inherited property, or simply need to sell quickly, we provide a fast, fair, and hassle-free solution.
               </p>
+              {slug === "wappingers-falls" && (
+                <p>
+                  Wappingers Falls sits next to the Town of Fishkill in southern Dutchess County. If you need to{" "}
+                  <Link href="/sell-my-house-fast-fishkill-ny" className="text-[#1a3d1a] font-semibold underline-offset-2 hover:text-[#F5C518] hover:underline">
+                    sell a house in Fishkill
+                  </Link>
+                  , we buy there as well, with the same cash offer and closing process.
+                </p>
+              )}
+              {slug === "hyde-park" && (
+                <p>
+                  We also buy elsewhere in Dutchess County. If you need to{" "}
+                  <Link href="/sell-my-house-fast-fishkill-ny" className="text-[#1a3d1a] font-semibold underline-offset-2 hover:text-[#F5C518] hover:underline">
+                    sell a house in Fishkill
+                  </Link>
+                  , farther south along Route 9 and I-84, that town-and-village page explains the cash sale process there.
+                </p>
+              )}
               {city.nearbyTowns && city.nearbyTowns.length > 0 && (
                 <div className="mt-8 p-6 rounded-2xl bg-gray-50">
                   <p className="font-bold text-[#1a3d1a] mb-3">We Also Buy Houses Near {city.name}:</p>

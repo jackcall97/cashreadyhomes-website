@@ -27,12 +27,12 @@ export interface CityPageContent {
 
 export const cityPageContent: Record<string, CityPageContent> = {
   poughkeepsie: {
-    metaTitle: "Sell My House Fast in Poughkeepsie NY | Cash Offer, As-Is",
+    metaTitle: "Sell My House Fast in Poughkeepsie, NY | Cash in 24 Hours",
     metaDescription:
-      "Sell your house fast in the City or Town of Poughkeepsie, NY. Cash Ready Homes buys as-is for cash, closes on your timeline with a NY attorney and title, and charges no realtor commissions.",
+      "Sell my house fast in Poughkeepsie, NY (City or Town), as-is. Offer in 24 hours, close in 7-30 days, no commissions, closing costs covered. (929) 356-5144.",
     h1: "Sell Your House Fast in Poughkeepsie, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Poughkeepsie — both the City of Poughkeepsie and the surrounding Town of Poughkeepsie in Dutchess County. If you need to sell without repairs, showings, or a long listing, we review your property and present a cash offer you can accept or decline. We buy as-is, including older homes that need work, rentals with tenants in place, vacant houses, and estate properties. Closings are coordinated with a New York real estate attorney and a title company, and you choose the timeline that fits your situation. There are no realtor commissions and no fees charged by us. Whether your mailing address says Poughkeepsie but your tax bill is City or Town, we buy throughout both municipalities.",
+      "To sell your house fast in Poughkeepsie, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in both the City of Poughkeepsie and the surrounding Town of Poughkeepsie as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and you don’t need to repair or clean the house. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing. Whether your mailing address says Poughkeepsie but your tax bill is City or Town, we buy throughout both municipalities.",
     sections: [
       {
         heading: "City of Poughkeepsie vs. Town of Poughkeepsie",
@@ -52,7 +52,7 @@ export const cityPageContent: Record<string, CityPageContent> = {
         heading: "Commuting, campuses, and why sellers want certainty",
         paragraphs: [
           "Poughkeepsie is a regional hub: U.S. Route 9 meets U.S. 44 / N.Y. 55 in the area, and Metro-North’s Hudson Line terminates at the Poughkeepsie station (with Amtrak service at the same station). The Town of Poughkeepsie also includes the New Hamburg Metro-North stop. Nearby campuses — including Vassar College, Marist College, and Dutchess Community College — and landmarks such as the Walkway Over the Hudson shape local demand, but they do not remove the friction of traditional sales when a house needs work, tenants are in place, or an estate needs a clean close.",
-          "If listing, repairs, and open houses are not realistic, a direct cash sale can be simpler. Tell us about the property, receive a cash offer, and pick a closing date that works with your attorney and the title company. Learn the full steps on our how-it-works page, or start with Dutchess County coverage if you are comparing options across the county.",
+          "If listing, repairs, and open houses are not realistic, a direct cash sale can be simpler. Tell us about the property, receive a cash offer, and pick a closing date that works with your attorney and the title company. Learn the full steps on our how-it-works page, or start with Dutchess County coverage if you are comparing options across the county. If you need to [sell a house in Fishkill](/sell-my-house-fast-fishkill-ny), that nearby town-and-village page covers the I-84 corridor in more detail.",
         ],
       },
     ],
@@ -101,12 +101,12 @@ export const cityPageContent: Record<string, CityPageContent> = {
   },
 
   fishkill: {
-    metaTitle: "Sell My House Fast in Fishkill NY | Town & Village Cash Buyers",
+    metaTitle: "Sell My House Fast in Fishkill, NY | Cash Offer in 24 Hours",
     metaDescription:
-      "Sell your house fast in the Town or Village of Fishkill, NY. Local cash buyer for as-is homes near I-84 and Beacon. NY attorney closing, your timeline, no realtor commissions.",
+      "Sell my house fast in Fishkill, NY — Town or Village, as-is. Offer in 24 hours, close in 7-30 days, no commissions, closing costs covered. (929) 356-5144.",
     h1: "Sell Your House Fast in Fishkill, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Fishkill, Dutchess County — covering both the Town of Fishkill and the incorporated Village of Fishkill. We are a local cash home buyer: you tell us about the property, we present a cash offer, and if you accept we close on your schedule with a New York real estate attorney and title company. Homes can be sold as-is, including houses that need repairs, vacant properties, rentals with tenants, and estate situations. We do not charge realtor commissions or fees from us. Fishkill’s split between town and village government, I-84 access, and proximity to Beacon’s Metro-North station make the area convenient for many households — and a direct cash sale can be the simplest path when a traditional listing is not.",
+      "To sell your house fast in Fishkill, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in the Town and Village of Fishkill as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and you don’t need to repair or clean the house. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
     sections: [
       {
         heading: "Town of Fishkill vs. Village of Fishkill",
@@ -132,29 +132,29 @@ export const cityPageContent: Record<string, CityPageContent> = {
     ],
     faqItems: [
       {
-        question: "Is the Town of Fishkill the same as the Village of Fishkill?",
+        question: "How do I sell my house fast in Fishkill, NY?",
         answer:
-          "No. The Village of Fishkill is an incorporated village inside the Town of Fishkill, with its own village government and hall on Main Street. The Town of Fishkill is the larger municipality with Town Hall on Route 52. We buy houses in both.",
+          "Send us the property address by phone or form, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York real estate attorney handles the closing, and the deed is recorded with the Dutchess County Clerk in Poughkeepsie. You don’t pay realtor commissions, and you don’t need to repair or clean the house first.",
       },
       {
-        question: "Do you buy Fishkill houses that need repairs or are vacant?",
+        question: "What does a seller pay at closing in New York?",
         answer:
-          "Yes. We buy Fishkill properties as-is — including homes that need structural or cosmetic work, vacant houses, and properties that would be hard to show. No repairs are required before closing.",
+          "New York’s real estate transfer tax is $2 for every $500 of the sale price, and the seller normally pays it; on a $400,000 sale that is $1,600. Cash Ready Homes pays the seller’s closing costs, including that transfer tax. The settlement statement shows every line before you sign.",
       },
       {
-        question: "Can I sell a Fishkill rental with tenants still living there?",
+        question: "I live in the Village of Fishkill. Do I owe village taxes?",
         answer:
-          "Yes. We can purchase tenant-occupied houses in the Town or Village of Fishkill. You do not have to complete an eviction or wait for a lease to end before requesting a cash offer.",
+          "Village residents pay village property tax in addition to town, county and school taxes. The Town of Fishkill property tax bill arrives in January and is due the last day of February; the school bill arrives in September and is due 30 days later; Village bills are mailed June 1 and due July 1, and unpaid village taxes go to Dutchess County on November 1. If you’re behind on property taxes, those back taxes are paid off from the sale at closing. Tell us what you owe so the payoff can be included.",
       },
       {
-        question: "How do Fishkill cash closings work with New York attorneys?",
+        question: "What if work on my Fishkill house was done without a permit?",
         answer:
-          "Accepted offers close with a New York real estate attorney and a title company. Dutchess County deeds are recorded with the County Clerk in Poughkeepsie. You choose the closing timeline; we do not charge realtor commissions or fees from us.",
+          "The Town of Fishkill Building Department says that work done without a permit means you can’t get a Certificate of Occupancy or Certificate of Compliance, and can bring a stop-work order and fines. We buy houses as-is and take known issues into account in our offer, so tell us what you know. For permit history, contact the Town Building Department at (845) 831-7800 ext. 3322.",
       },
       {
-        question: "Where do Fishkill residents usually catch Metro-North?",
+        question: "Is a cash sale or listing with an agent better for a Fishkill home?",
         answer:
-          "There is no Metro-North station inside the Town or Village of Fishkill. Many area residents use the Beacon station on Metro-North’s Hudson Line. That commute pattern is common locally, but it does not change how a cash sale works — we still buy based on the property and clear title.",
+          "If your Fishkill house is in good shape and you have a few months, listing with an agent may bring a higher price, though you’d pay commission and prepare the house. A cash sale makes the most sense when you need certainty and speed, or the house needs repairs, is vacant or has tenants. We’ll give you the number and you can compare it against a listing.",
       },
     ],
     internalLinks: [

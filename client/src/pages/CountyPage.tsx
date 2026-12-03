@@ -11,6 +11,7 @@ import SEOHead, {
 import LeadForm from "@/components/LeadForm";
 import { getCountyBySlug } from "@/data/locations";
 import { getCountyPageContent } from "@/data/countyPages";
+import LinkedText from "@/components/LinkedText";
 
 const PHONE = "(929) 356-5144";
 const PHONE_HREF = "tel:+19293565144";
@@ -158,7 +159,9 @@ export default function CountyPage({ countySlug }: { countySlug?: string } = {})
                   <h2 className="text-[#1a3d1a] font-black text-3xl mb-6">{section.heading}</h2>
                   <div className="text-gray-600 leading-relaxed space-y-4">
                     {section.paragraphs.map((p) => (
-                      <p key={p.slice(0, 48)}>{p}</p>
+                      <p key={p.slice(0, 48)}>
+                        <LinkedText text={p} />
+                      </p>
                     ))}
                   </div>
                 </div>

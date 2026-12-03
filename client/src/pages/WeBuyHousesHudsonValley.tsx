@@ -49,8 +49,8 @@ export default function WeBuyHousesHudsonValley() {
   return (
     <SiteLayout>
       <SEOHead
-        title="We Buy Houses Hudson Valley NY | Cash Ready Homes | Any Condition"
-        description="We buy houses for cash throughout Hudson Valley, NY. Westchester, Dutchess, Orange, Putnam, Rockland & Ulster Counties. Any condition. Free offer in 24 hours."
+        title="We Buy Houses in Hudson Valley, NY | Cash Home Buyer"
+        description="Cash home buyer in the Hudson Valley, NY. We buy houses as-is across six counties. Offer in 24 hours, close in 7-30 days, closing costs covered. (929) 356-5144."
         canonical="/we-buy-houses-hudson-valley-ny"
         keywords={["we buy houses Hudson Valley NY", "cash home buyers Hudson Valley", "sell house fast NY", "buy houses any condition Hudson Valley", "cash offer Hudson Valley"]}
         schema={schema}
@@ -69,7 +69,7 @@ export default function WeBuyHousesHudsonValley() {
                 We Buy Houses in the Hudson Valley, NY
               </h1>
               <p className="text-gray-300 text-lg mb-8">
-                Cash Ready Homes buys houses throughout Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties — in any condition, for any reason. Get a free cash offer in 24 hours and close in as little as 7 days.
+                Looking for a cash home buyer in the Hudson Valley? We buy houses throughout Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties as-is, give you a cash offer within 24 hours, and close in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and you don’t need to repair or clean the house. Call (929) 356-5144 or use the form below.
               </p>
               <div className="flex flex-wrap gap-4 mb-8">
                 {["Cash offer in 24 hours", "Close in 7–30 days", "No repairs needed", "Zero fees or commissions", "Any condition accepted"].map(b => (

@@ -120,7 +120,7 @@ export const countyPageContent: Record<string, CountyPageContent> = {
         heading: "Dutchess County’s east-bank geography and municipalities",
         paragraphs: [
           "Dutchess runs along the Hudson’s eastern shore from the Putnam line north toward Columbia County. U.S. Route 9 is a north–south spine; I-84 crosses the southern end near Fishkill and the Newburgh–Beacon Bridge approach. Metro-North’s Hudson Line serves Beacon and terminates at Poughkeepsie (with Amtrak at the same station), and the Town of Poughkeepsie also includes the New Hamburg stop. That transit and highway pattern supports regional demand, but it does not remove friction when a house needs work, tenants are in place, or an estate must close cleanly.",
-          "Municipal boundaries matter. “Poughkeepsie” alone can mean the City of Poughkeepsie (county seat on the river) or the surrounding Town of Poughkeepsie — separate tax bills and halls. Beacon and Fishkill likewise combine city/town or town/village layers sellers often discover only on a tax statement. We buy across those municipalities and keep dedicated pages for Poughkeepsie, Beacon, Fishkill, Hyde Park, Rhinebeck, Wappingers Falls, Millbrook, and Red Hook.",
+          "Municipal boundaries matter. “Poughkeepsie” alone can mean the City of Poughkeepsie (county seat on the river) or the surrounding Town of Poughkeepsie — separate tax bills and halls. Beacon and Fishkill likewise combine city/town or town/village layers sellers often discover only on a tax statement. We buy across those municipalities and keep dedicated pages for Poughkeepsie, Beacon, Hyde Park, Rhinebeck, Wappingers Falls, Millbrook, and Red Hook. If you need to [sell a house in Fishkill](/sell-my-house-fast-fishkill-ny), that town-and-village page covers the I-84 corridor in more detail.",
         ],
       },
       {
@@ -268,12 +268,12 @@ export const countyPageContent: Record<string, CountyPageContent> = {
   },
 
   putnam: {
-    metaTitle: "Sell My House Fast Putnam County NY | As-Is Cash",
+    metaTitle: "Sell My House Fast in Putnam County, NY | 24-Hour Cash",
     metaDescription:
-      "Sell your Putnam County, NY house as-is for cash — Carmel, Brewster, Cold Spring, Mahopac. Attorney closing, your timeline, no realtor commissions.",
+      "Sell my house fast in Putnam County, NY — Carmel, Brewster, Cold Spring. Offer in 24 hours, close in 7-30 days, as-is, closing costs covered. (929) 356-5144.",
     h1: "Sell Your House Fast in Putnam County, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Putnam County — the compact county between Westchester and Dutchess, with Carmel as county seat and Hudson Highlands villages such as Cold Spring on the river. If your Putnam home needs work, sits vacant, came through an estate, or simply will not fit a long listing, we can make a cash offer and close on your timeline with a New York real estate attorney and title company. We buy as-is in Carmel (including Lake Carmel and Mahopac areas), Brewster, Cold Spring, Patterson, and elsewhere in the county. No realtor commissions and no fees charged by us.",
+      "To sell your house fast in Putnam County, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Carmel (including Lake Carmel and Mahopac), Brewster, Cold Spring, Patterson, and elsewhere in the county as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and you don’t need to repair or clean the house. Call (929) 356-5144 or use the form below, and a New York real estate attorney and title company handle the closing. County records and Surrogate’s Court are in Carmel. Putnam sits between Westchester and Dutchess, with Hudson Highlands villages such as Cold Spring on the river.",
     sections: [
       {
         heading: "Putnam’s small-county map: lakes, Highlands, and rail",
@@ -344,12 +344,12 @@ export const countyPageContent: Record<string, CountyPageContent> = {
   },
 
   rockland: {
-    metaTitle: "Sell My House Fast Rockland County NY | Cash Offer",
+    metaTitle: "We Buy Houses in Rockland County, NY | Cash Offer, As-Is",
     metaDescription:
-      "Cash home buyer in Rockland County, NY — Nyack, Spring Valley, New City, Suffern & more. As-is offers, attorney closings, no realtor commissions.",
+      "We buy houses in Rockland County, NY for cash — Nyack, New City, Suffern. Offer in 24 hours, close in 7-30 days, as-is, closing costs covered. (929) 356-5144.",
     h1: "Sell Your House Fast in Rockland County, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Rockland County on the west bank of the Hudson, just north of New Jersey and a short drive from the George Washington Bridge corridor. From Nyack’s river villages to Spring Valley, New City, Suffern, Haverstraw, and Nanuet, we review properties as they stand and present cash offers without requiring repairs or empty tenants first. Closings use a New York real estate attorney and title company on your schedule. There are no realtor commissions and no fees charged by us.",
+      "We buy houses in Rockland County, NY for cash: send us the address and Cash Ready Homes Hudson Valley will review your property as-is — from Nyack’s river villages to Spring Valley, New City, Suffern, Haverstraw, and Nanuet — give you a cash offer within 24 hours, and close in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and you don’t need to repair or clean the house or move tenants out first. Call (929) 356-5144 or use the form below. Closings use a New York real estate attorney and title company; county courts and land records are in New City, just north of New Jersey and a short drive from the George Washington Bridge corridor.",
     sections: [
       {
         heading: "Rockland’s west-bank communities and why local structure matters",
