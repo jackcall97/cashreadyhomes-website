@@ -21,7 +21,7 @@ export default function SmsTerms() {
         <div className="container max-w-3xl mx-auto prose prose-gray prose-headings:text-[#1a3d1a] prose-headings:font-black prose-a:text-[#1a3d1a]">
           <h2>1. Program Description</h2>
           <p>
-            Cash Ready Homes Hudson Valley Seller Follow-Up is a text messaging program. Messages are sent by Integral Homes LLC, doing business as Cash Ready Homes Hudson Valley.
+            Cash Ready Homes Hudson Valley Seller Follow-Up is a text messaging program.
           </p>
           <p>
             We send texts about your property inquiry, such as offer updates, appointment scheduling, and follow-ups. We send these texts only to people who gave us their number and consented to receive them, for example through a website form or by asking us to text them.
