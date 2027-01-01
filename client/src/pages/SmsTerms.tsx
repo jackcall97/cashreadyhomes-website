@@ -24,7 +24,7 @@ export default function SmsTerms() {
             Cash Ready Homes Hudson Valley Seller Follow-Up is a text messaging program.
           </p>
           <p>
-            We send texts about your property inquiry, such as offer updates, appointment scheduling, and follow-ups. We send these texts only to people who gave us their number and consented to receive them, for example through a website form or by asking us to text them. You may also give consent verbally during a phone call with us, and we keep a record of that consent.
+            We send texts about your property inquiry, such as offer updates, appointment scheduling, and follow-ups, as well as occasional marketing texts about selling your property. We send these texts only to people who gave us their number and consented to receive them, for example through a website form or by asking us to text them. You may also give consent verbally during a phone call with us, and we keep a record of that consent.
           </p>
 
           <h2>2. Consent</h2>

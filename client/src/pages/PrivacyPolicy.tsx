@@ -35,7 +35,7 @@ export default function PrivacyPolicy() {
 
           <h2>3. SMS Messaging</h2>
           <p>
-            By checking the SMS consent box on our forms, you agree to receive text messages from Cash Ready Homes Hudson Valley regarding your property inquiry. You may also give consent verbally during a phone call with us, and we keep a record of that consent. When you consent to receive text messages, we collect your mobile number and a record of your consent. We use this information to follow up with you about your property inquiry.
+            By checking the SMS consent box on our forms, you agree to receive text messages from Cash Ready Homes Hudson Valley regarding your property inquiry, including occasional marketing texts about selling your property. You may also give consent verbally during a phone call with us, and we keep a record of that consent. When you consent to receive text messages, we collect your mobile number and a record of your consent. We use this information to follow up with you about your property inquiry, including sending occasional marketing texts about selling your property.
           </p>
           <p>
             Message frequency varies. Message and data rates may apply. You may opt out at any time by replying STOP to any message. Reply HELP for help.
