@@ -34,6 +34,7 @@ const routes = [
   ...cities.map(c => [`/sell-my-house-fast-${c}-ny`, "monthly", "0.9", today]),
   ...situations.map(s => [`/situations/${s}`, "monthly", "0.8", today]),
   ...posts.map(p => [`/blog/${p.slug}`, "monthly", "0.7", (p.updated || p.date).slice(0, 10)]),
+  ["/sms-terms", "monthly", "0.3", today],
   // Rendered but kept out of the sitemap (matches the live sitemap)
   ["/privacy-policy", null, null, null, false],
   ["/terms-of-use", null, null, null, false],

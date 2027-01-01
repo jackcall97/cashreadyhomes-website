@@ -17,6 +17,7 @@ import SituationPage from "./pages/SituationPage";
 import { getCityBySlug, getCountyBySlug } from "./data/locations";
 import PrivacyPolicyPage from "./pages/PrivacyPolicy";
 import TermsOfUsePage from "./pages/TermsOfUse";
+import SmsTermsPage from "./pages/SmsTerms";
 import WeBuyHousesHudsonValley from "./pages/WeBuyHousesHudsonValley";
 
 /**
@@ -66,6 +67,7 @@ function Router() {
       {/* Legal pages */}
       <Route path="/privacy-policy" component={PrivacyPolicyPage} />
       <Route path="/terms-of-use" component={TermsOfUsePage} />
+      <Route path="/sms-terms" component={SmsTermsPage} />
 
       {/* SEO landing pages */}
       <Route path="/we-buy-houses-hudson-valley-ny" component={WeBuyHousesHudsonValley} />

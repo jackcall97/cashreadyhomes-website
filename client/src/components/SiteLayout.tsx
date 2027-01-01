@@ -253,6 +253,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
             <div className="flex gap-6">
               <Link href="/privacy-policy" className="hover:text-white transition-colors" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Privacy Policy</Link>
               <Link href="/terms-of-use" className="hover:text-white transition-colors" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Terms of Use</Link>
+              <Link href="/sms-terms" className="hover:text-white transition-colors" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>SMS Terms</Link>
             </div>
           </div>
         </div>

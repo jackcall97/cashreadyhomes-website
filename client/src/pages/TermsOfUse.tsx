@@ -39,6 +39,10 @@ export default function TermsOfUse() {
             Submitting a form on our website does not create a binding agreement or guarantee a specific offer amount. Any cash offer is subject to property inspection, title review, and mutual agreement between the parties. There is never any obligation to accept an offer.
           </p>
 
+          <p>
+            For text messaging, please see our <a href="/sms-terms">SMS Terms &amp; Conditions</a>.
+          </p>
+
           <h2>5. Intellectual Property</h2>
           <p>
             All content on this website, including text, graphics, logos, and images, is the property of Cash Ready Homes Hudson Valley and is protected by applicable intellectual property laws. You may not reproduce or distribute any content without our written permission.

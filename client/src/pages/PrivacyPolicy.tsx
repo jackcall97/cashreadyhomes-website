@@ -13,7 +13,7 @@ export default function PrivacyPolicy() {
       <section style={{ backgroundColor: "#1a3d1a" }} className="py-16">
         <div className="container text-center">
           <h1 className="text-white font-black text-4xl lg:text-5xl mb-4">Privacy Policy</h1>
-          <p className="text-gray-300 text-lg">Last updated: July 2026</p>
+          <p className="text-gray-300 text-lg">Last updated: January 2027</p>
         </div>
       </section>
 
@@ -35,12 +35,21 @@ export default function PrivacyPolicy() {
 
           <h2>3. SMS Messaging</h2>
           <p>
-            By checking the SMS consent box on our forms, you agree to receive text messages from Cash Ready Homes Hudson Valley regarding your property inquiry. Message and data rates may apply. You may opt out at any time by replying STOP to any message. We do not share your phone number with third parties for marketing purposes.
+            By checking the SMS consent box on our forms, you agree to receive text messages from Cash Ready Homes Hudson Valley regarding your property inquiry. When you consent to receive text messages, we collect your mobile number and a record of your consent. We use this information to follow up with you about your property inquiry.
+          </p>
+          <p>
+            Message frequency varies. Message and data rates may apply. You may opt out at any time by replying STOP to any message. Reply HELP for help.
+          </p>
+          <p>
+            No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with or sold to any third parties.
+          </p>
+          <p>
+            For more information, please read our <a href="/sms-terms">SMS Terms &amp; Conditions</a>.
           </p>
 
           <h2>4. Sharing of Information</h2>
           <p>
-            We do not sell, trade, or rent your personal information to third parties. We may share your information with trusted service providers who assist us in operating our website and conducting our business, provided those parties agree to keep this information confidential.
+            We do not sell, trade, or rent your personal information to third parties. We may share your information with trusted service providers who assist us in operating our website and conducting our business, provided those parties agree to keep this information confidential. This sharing excludes SMS opt-in data and consent.
           </p>
 
           <h2>5. Data Security</h2>
