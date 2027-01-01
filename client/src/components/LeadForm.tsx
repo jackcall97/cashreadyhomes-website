@@ -156,9 +156,16 @@ export default function LeadForm({
             checked={form.smsConsent}
             onChange={(e) => setForm({ ...form, smsConsent: e.target.checked })}
           />
-          <label htmlFor={`sms-consent-${variant}`} className={`text-xs leading-relaxed cursor-pointer ${isHero ? "text-gray-500" : "text-gray-400"}`}>
-            I consent to receive SMS text messages from Cash Ready Homes Hudson Valley regarding my property inquiry. Message and data rates may apply. Reply STOP to opt out at any time.
-          </label>
+          <div>
+            <label htmlFor={`sms-consent-${variant}`} className={`text-xs leading-relaxed cursor-pointer ${isHero ? "text-gray-500" : "text-gray-400"}`}>
+              I agree to receive SMS texts, including marketing texts, from Cash Ready Homes Hudson Valley about selling my property. Message frequency may vary. Standard message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase or sale.
+            </label>
+            <p className={`mt-1 text-xs leading-relaxed ${isHero ? "text-[#1a3d1a]" : "text-gray-300"}`}>
+              <a href="/privacy-policy" className="underline hover:no-underline">Privacy Policy</a>
+              {" | "}
+              <a href="/sms-terms" className="underline hover:no-underline">SMS Terms</a>
+            </p>
+          </div>
         </div>
 
         <button
