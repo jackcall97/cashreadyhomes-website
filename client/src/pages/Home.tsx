@@ -1,10 +1,11 @@
-import { useState, useEffect, useRef, type TouchEvent } from "react";
+import { useEffect } from "react";
 import { Link } from "wouter";
-import { Star, ArrowRight, Home as HomeIcon, ChevronLeft, ChevronRight, Wrench, Calendar, DollarSign, CheckCircle, MapPin, AlertTriangle, Key, FileText, Flame, Building2, ClipboardCheck } from "lucide-react";
+import { Star, ArrowRight, Home as HomeIcon, Wrench, Calendar, DollarSign, CheckCircle, MapPin, AlertTriangle, Key, FileText, Flame, Building2, ClipboardCheck } from "lucide-react";
 import SiteLayout from "@/components/SiteLayout";
 import LeadForm from "@/components/LeadForm";
 import SEOHead, { homeEntityGraph } from "@/components/SEOHead";
 import YouTubeFacade from "@/components/YouTubeFacade";
+import BeforeAfterCarousel from "@/components/BeforeAfterCarousel";
 
 const PHONE = "(929) 356-5144";
 const PHONE_HREF = "tel:+19293565144";
@@ -118,8 +119,6 @@ const reviews = [
 ];
 
 export default function Home() {
-  const [carouselIdx, setCarouselIdx] = useState(0);
-
   // Scroll to #get-offer when navigated here via /#get-offer link
   useEffect(() => {
     if (window.location.hash === '#get-offer') {
@@ -129,53 +128,6 @@ export default function Home() {
       }
     }
   }, []);
-
-  const prevSlide = () => setCarouselIdx((i) => (i - 1 + beforeAfterPhotos.length) % beforeAfterPhotos.length);
-  const nextSlide = () => setCarouselIdx((i) => (i + 1) % beforeAfterPhotos.length);
-
-  const swipeStart = useRef<{ x: number; y: number; id: number; vertical: boolean } | null>(null);
-  const suppressSwipeClick = useRef(false);
-
-  const handleCarouselSwipeStart = (e: TouchEvent<HTMLDivElement>) => {
-    suppressSwipeClick.current = false;
-    if (e.touches.length !== 1) {
-      swipeStart.current = null;
-      return;
-    }
-    const t = e.touches[0];
-    swipeStart.current = { x: t.clientX, y: t.clientY, id: t.identifier, vertical: false };
-  };
-
-  const handleCarouselSwipeMove = (e: TouchEvent<HTMLDivElement>) => {
-    const start = swipeStart.current;
-    if (!start) return;
-    if (e.touches.length !== 1) {
-      swipeStart.current = null;
-      return;
-    }
-    const t = e.touches[0];
-    if (t.identifier !== start.id) return;
-    const dx = t.clientX - start.x;
-    const dy = t.clientY - start.y;
-    if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) start.vertical = true;
-    if (!start.vertical && Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) {
-      suppressSwipeClick.current = true;
-    }
-  };
-
-  const handleCarouselSwipeEnd = (e: TouchEvent<HTMLDivElement>) => {
-    const start = swipeStart.current;
-    swipeStart.current = null;
-    if (!start || start.vertical) return;
-    const t = Array.from(e.changedTouches).find((touch) => touch.identifier === start.id);
-    if (!t) return;
-    const dx = t.clientX - start.x;
-    const dy = t.clientY - start.y;
-    if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return;
-    suppressSwipeClick.current = true;
-    if (dx < 0) nextSlide();
-    else prevSlide();
-  };
 
   return (
     <SiteLayout>
@@ -349,90 +301,7 @@ export default function Home() {
             <h2 id="before-after-heading" className="text-[#1a3d1a] font-black text-3xl lg:text-4xl">Before & After</h2>
             <p className="text-gray-500 mt-3 max-w-xl mx-auto">We buy houses in any condition and transform them into beautiful homes for the community.</p>
           </div>
-          <div
-            className="max-w-4xl mx-auto"
-            onKeyDown={(e) => {
-              if (e.altKey || e.ctrlKey || e.metaKey) return;
-              if (e.key === "ArrowLeft") {
-                e.preventDefault();
-                prevSlide();
-              } else if (e.key === "ArrowRight") {
-                e.preventDefault();
-                nextSlide();
-              }
-            }}
-          >
-            <div
-              className="grid grid-cols-1 sm:grid-cols-2 gap-4 relative rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a3d1a] focus-visible:ring-offset-4"
-              aria-live="polite"
-              role="group"
-              aria-label="Before and after photos"
-              tabIndex={0}
-              data-swipe="before-after-carousel"
-              style={{ touchAction: "pan-y" }}
-              onTouchStart={handleCarouselSwipeStart}
-              onTouchMove={handleCarouselSwipeMove}
-              onTouchEnd={handleCarouselSwipeEnd}
-              onTouchCancel={() => { swipeStart.current = null; }}
-              onPointerDown={() => { suppressSwipeClick.current = false; }}
-              onClickCapture={(e) => {
-                if (suppressSwipeClick.current && e.detail !== 0) {
-                  e.preventDefault();
-                  e.stopPropagation();
-                  suppressSwipeClick.current = false;
-                }
-              }}
-            >
-              {(["before", "after"] as const).map((side) => {
-                const current = beforeAfterPhotos[carouselIdx];
-                const photo = current[side];
-                return (
-                  <div key={side} className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100">
-                    <img
-                      src={photo.src}
-                      srcSet={photo.srcSet}
-                      sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 927px) calc(50vw - 24px), 440px"
-                      width={photo.width}
-                      height={photo.height}
-                      alt={photo.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="before-after-label">{side === "before" ? current.firstLabel : "AFTER"}</div>
-                  </div>
-                );
-              })}
-            </div>
-            <div className="text-center mt-4">
-              <span className="block text-[#1a3d1a] font-bold text-lg">Fishkill, NY: bought as-is, renovated by our team</span>
-              <span className="block text-gray-500 text-sm mt-1">
-                {beforeAfterPhotos[carouselIdx].room} · {carouselIdx + 1} of {beforeAfterPhotos.length}
-              </span>
-            </div>
-            <div className="flex items-center justify-between mt-6">
-              <button type="button" aria-label="Previous before and after photos" onClick={prevSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
-                <ChevronLeft className="w-5 h-5 text-gray-600 group-hover:text-[#1a3d1a]" />
-              </button>
-              <div className="text-center">
-                <div className="flex gap-2 justify-center mt-2">
-                  {beforeAfterPhotos.map((_, i) => (
-                    <button
-                      type="button"
-                      key={i}
-                      aria-label={`Show ${beforeAfterPhotos[i].room.toLowerCase()} photos`}
-                      aria-pressed={i === carouselIdx}
-                      onClick={() => setCarouselIdx(i)}
-                      className={`w-2.5 h-2.5 rounded-full transition-all ${i === carouselIdx ? "bg-[#F5C518] w-6" : "bg-gray-300"}`}
-                    />
-                  ))}
-                </div>
-              </div>
-              <button type="button" aria-label="Next before and after photos" onClick={nextSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
-                <ChevronRight className="w-5 h-5 text-gray-600 group-hover:text-[#1a3d1a]" />
-              </button>
-            </div>
-          </div>
+          <BeforeAfterCarousel pairs={beforeAfterPhotos} />
         </div>
       </section>
 
