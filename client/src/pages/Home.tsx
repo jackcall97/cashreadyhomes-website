@@ -12,15 +12,77 @@ const PHONE_HREF = "tel:+19293565144";
 // Before/After data
 const beforeAfterPhotos = [
   {
-    before: "/manus-storage/before-living-room_c722afb0.png",
-    after: "/manus-storage/after-living-room_bdb56f78.png",
-    location: "",
+    "room": "Front exterior",
+    "firstLabel": "BEFORE",
+    "before": {
+      "src": "/manus-storage/fishkill-exterior-before-1200.webp",
+      "srcSet": "/manus-storage/fishkill-exterior-before-640.webp 640w, /manus-storage/fishkill-exterior-before-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Front exterior before renovation, Fishkill NY"
+    },
+    "after": {
+      "src": "/manus-storage/fishkill-exterior-after-960.webp",
+      "srcSet": "/manus-storage/fishkill-exterior-after-640.webp 640w, /manus-storage/fishkill-exterior-after-960.webp 960w",
+      "width": 960,
+      "height": 720,
+      "alt": "Front exterior after renovation, Fishkill NY"
+    }
   },
   {
-    before: "/manus-storage/before-kitchen_01c4b59c.png",
-    after: "/manus-storage/after-kitchen_f7ec6726.png",
-    location: "",
+    "room": "Living room",
+    "firstLabel": "BEFORE",
+    "before": {
+      "src": "/manus-storage/fishkill-living-room-before-1200.webp",
+      "srcSet": "/manus-storage/fishkill-living-room-before-640.webp 640w, /manus-storage/fishkill-living-room-before-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Living room before renovation, Fishkill NY"
+    },
+    "after": {
+      "src": "/manus-storage/fishkill-living-room-after-1200.webp",
+      "srcSet": "/manus-storage/fishkill-living-room-after-640.webp 640w, /manus-storage/fishkill-living-room-after-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Living room after renovation, Fishkill NY"
+    }
   },
+  {
+    "room": "Bathroom",
+    "firstLabel": "BEFORE",
+    "before": {
+      "src": "/manus-storage/fishkill-bathroom-before-1200.webp",
+      "srcSet": "/manus-storage/fishkill-bathroom-before-640.webp 640w, /manus-storage/fishkill-bathroom-before-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Bathroom before renovation, Fishkill NY"
+    },
+    "after": {
+      "src": "/manus-storage/fishkill-bathroom-after-1200.webp",
+      "srcSet": "/manus-storage/fishkill-bathroom-after-640.webp 640w, /manus-storage/fishkill-bathroom-after-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Bathroom after renovation, Fishkill NY"
+    }
+  },
+  {
+    "room": "Great room",
+    "firstLabel": "DURING",
+    "before": {
+      "src": "/manus-storage/fishkill-great-room-before-1200.webp",
+      "srcSet": "/manus-storage/fishkill-great-room-before-640.webp 640w, /manus-storage/fishkill-great-room-before-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Great room during renovation, Fishkill NY"
+    },
+    "after": {
+      "src": "/manus-storage/fishkill-great-room-after-1200.webp",
+      "srcSet": "/manus-storage/fishkill-great-room-after-640.webp 640w, /manus-storage/fishkill-great-room-after-1200.webp 1200w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Great room after renovation, Fishkill NY"
+    }
+  }
 ];
 
 const benefits = [
@@ -236,50 +298,61 @@ export default function Home() {
       </section>
 
       {/* ===== BEFORE / AFTER CAROUSEL ===== */}
-      <section className="py-20 bg-white">
+      <section id="before-after" className="py-20 bg-white" aria-labelledby="before-after-heading">
         <div className="container">
-          <div className="text-center mb-14">
+          <div className="text-center mb-10 md:mb-14">
             <p className="text-[#F5C518] font-bold text-sm uppercase tracking-widest mb-2">Real Results</p>
-            <h2 className="text-[#1a3d1a] font-black text-3xl lg:text-4xl">Before & After</h2>
+            <h2 id="before-after-heading" className="text-[#1a3d1a] font-black text-3xl lg:text-4xl">Before & After</h2>
             <p className="text-gray-500 mt-3 max-w-xl mx-auto">We buy houses in any condition and transform them into beautiful homes for the community.</p>
           </div>
           <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-2 gap-4 relative">
-              {/* Before */}
-              <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-                <img
-                  src={beforeAfterPhotos[carouselIdx].before}
-                  alt={`Before - ${beforeAfterPhotos[carouselIdx].location}`}
-                  className="w-full h-full object-cover"
-                />
-                <div className="before-after-label">BEFORE</div>
-              </div>
-              {/* After */}
-              <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-                <img
-                  src={beforeAfterPhotos[carouselIdx].after}
-                  alt={`After - ${beforeAfterPhotos[carouselIdx].location}`}
-                  className="w-full h-full object-cover"
-                />
-                <div className="before-after-label">AFTER</div>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 relative" aria-live="polite">
+              {(["before", "after"] as const).map((side) => {
+                const current = beforeAfterPhotos[carouselIdx];
+                const photo = current[side];
+                return (
+                  <div key={side} className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100">
+                    <img
+                      src={photo.src}
+                      srcSet={photo.srcSet}
+                      sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 927px) calc(50vw - 24px), 440px"
+                      width={photo.width}
+                      height={photo.height}
+                      alt={photo.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="before-after-label">{side === "before" ? current.firstLabel : "AFTER"}</div>
+                  </div>
+                );
+              })}
+            </div>
+            <div className="text-center mt-4">
+              <span className="block text-[#1a3d1a] font-bold text-lg">Fishkill, NY: bought as-is, renovated by our team</span>
+              <span className="block text-gray-500 text-sm mt-1">
+                {beforeAfterPhotos[carouselIdx].room} · {carouselIdx + 1} of {beforeAfterPhotos.length}
+              </span>
             </div>
             <div className="flex items-center justify-between mt-6">
-              <button onClick={prevSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
+              <button type="button" aria-label="Previous before and after photos" onClick={prevSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
                 <ChevronLeft className="w-5 h-5 text-gray-600 group-hover:text-[#1a3d1a]" />
               </button>
               <div className="text-center">
                 <div className="flex gap-2 justify-center mt-2">
                   {beforeAfterPhotos.map((_, i) => (
                     <button
+                      type="button"
                       key={i}
+                      aria-label={`Show ${beforeAfterPhotos[i].room.toLowerCase()} photos`}
+                      aria-pressed={i === carouselIdx}
                       onClick={() => setCarouselIdx(i)}
                       className={`w-2.5 h-2.5 rounded-full transition-all ${i === carouselIdx ? "bg-[#F5C518] w-6" : "bg-gray-300"}`}
                     />
                   ))}
                 </div>
               </div>
-              <button onClick={nextSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
+              <button type="button" aria-label="Next before and after photos" onClick={nextSlide} className="p-3 rounded-full border-2 border-gray-200 hover:border-[#F5C518] hover:bg-[#F5C518] transition-all group">
                 <ChevronRight className="w-5 h-5 text-gray-600 group-hover:text-[#1a3d1a]" />
               </button>
             </div>
