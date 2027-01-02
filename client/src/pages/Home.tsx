@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, type TouchEvent } from "react";
 import { Link } from "wouter";
 import { Star, ArrowRight, Home as HomeIcon, ChevronLeft, ChevronRight, Wrench, Calendar, DollarSign, CheckCircle, MapPin, AlertTriangle, Key, FileText, Flame, Building2, ClipboardCheck } from "lucide-react";
 import SiteLayout from "@/components/SiteLayout";
@@ -132,6 +132,50 @@ export default function Home() {
 
   const prevSlide = () => setCarouselIdx((i) => (i - 1 + beforeAfterPhotos.length) % beforeAfterPhotos.length);
   const nextSlide = () => setCarouselIdx((i) => (i + 1) % beforeAfterPhotos.length);
+
+  const swipeStart = useRef<{ x: number; y: number; id: number; vertical: boolean } | null>(null);
+  const suppressSwipeClick = useRef(false);
+
+  const handleCarouselSwipeStart = (e: TouchEvent<HTMLDivElement>) => {
+    suppressSwipeClick.current = false;
+    if (e.touches.length !== 1) {
+      swipeStart.current = null;
+      return;
+    }
+    const t = e.touches[0];
+    swipeStart.current = { x: t.clientX, y: t.clientY, id: t.identifier, vertical: false };
+  };
+
+  const handleCarouselSwipeMove = (e: TouchEvent<HTMLDivElement>) => {
+    const start = swipeStart.current;
+    if (!start) return;
+    if (e.touches.length !== 1) {
+      swipeStart.current = null;
+      return;
+    }
+    const t = e.touches[0];
+    if (t.identifier !== start.id) return;
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) start.vertical = true;
+    if (!start.vertical && Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) {
+      suppressSwipeClick.current = true;
+    }
+  };
+
+  const handleCarouselSwipeEnd = (e: TouchEvent<HTMLDivElement>) => {
+    const start = swipeStart.current;
+    swipeStart.current = null;
+    if (!start || start.vertical) return;
+    const t = Array.from(e.changedTouches).find((touch) => touch.identifier === start.id);
+    if (!t) return;
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return;
+    suppressSwipeClick.current = true;
+    if (dx < 0) nextSlide();
+    else prevSlide();
+  };
 
   return (
     <SiteLayout>
@@ -305,8 +349,40 @@ export default function Home() {
             <h2 id="before-after-heading" className="text-[#1a3d1a] font-black text-3xl lg:text-4xl">Before & After</h2>
             <p className="text-gray-500 mt-3 max-w-xl mx-auto">We buy houses in any condition and transform them into beautiful homes for the community.</p>
           </div>
-          <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 relative" aria-live="polite">
+          <div
+            className="max-w-4xl mx-auto"
+            onKeyDown={(e) => {
+              if (e.altKey || e.ctrlKey || e.metaKey) return;
+              if (e.key === "ArrowLeft") {
+                e.preventDefault();
+                prevSlide();
+              } else if (e.key === "ArrowRight") {
+                e.preventDefault();
+                nextSlide();
+              }
+            }}
+          >
+            <div
+              className="grid grid-cols-1 sm:grid-cols-2 gap-4 relative rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a3d1a] focus-visible:ring-offset-4"
+              aria-live="polite"
+              role="group"
+              aria-label="Before and after photos"
+              tabIndex={0}
+              data-swipe="before-after-carousel"
+              style={{ touchAction: "pan-y" }}
+              onTouchStart={handleCarouselSwipeStart}
+              onTouchMove={handleCarouselSwipeMove}
+              onTouchEnd={handleCarouselSwipeEnd}
+              onTouchCancel={() => { swipeStart.current = null; }}
+              onPointerDown={() => { suppressSwipeClick.current = false; }}
+              onClickCapture={(e) => {
+                if (suppressSwipeClick.current && e.detail !== 0) {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  suppressSwipeClick.current = false;
+                }
+              }}
+            >
               {(["before", "after"] as const).map((side) => {
                 const current = beforeAfterPhotos[carouselIdx];
                 const photo = current[side];
