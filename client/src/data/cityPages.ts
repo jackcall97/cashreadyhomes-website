@@ -126,7 +126,7 @@ export const cityPageContent: Record<string, CityPageContent> = {
         heading: "What kinds of Fishkill houses we buy",
         paragraphs: [
           "Local housing includes village and Main Street–area homes, suburban neighborhoods along the Route 9 and Route 52 corridors, and more rural or Highlands-edge properties toward Route 9D, plus hamlets such as Glenham and Brinckerhoff within the town. Sellers contact us when a house needs major repairs, when tenants make a traditional sale difficult, when a property is vacant, or when an inherited home must be sold through Dutchess County Surrogate’s Court processes in Poughkeepsie.",
-          "You do not need to renovate, stage, or wait out a long listing. Get a cash offer, choose a closing date, and let attorney and title handle the paperwork. For county-wide options see our Dutchess hub; for process details see how it works.",
+          "You do not need to renovate, stage, or wait out a long listing. Get a cash offer, choose a closing date, and let attorney and title handle the paperwork. For county-wide options see our Dutchess hub; for process details see how it works. If the house is in the county seat to the north, you can also [sell your house fast in Poughkeepsie](/sell-my-house-fast-poughkeepsie-ny).",
         ],
       },
     ],
@@ -149,7 +149,7 @@ export const cityPageContent: Record<string, CityPageContent> = {
       {
         question: "What if work on my Fishkill house was done without a permit?",
         answer:
-          "The Town of Fishkill Building Department says that work done without a permit means you can’t get a Certificate of Occupancy or Certificate of Compliance, and can bring a stop-work order and fines. We buy houses as-is and take known issues into account in our offer, so tell us what you know. For permit history, contact the Town Building Department at (845) 831-7800 ext. 3322.",
+          "The Town of Fishkill Building Department says that work done without a permit means you can’t get a Certificate of Occupancy or Certificate of Compliance, and can bring a stop-work order and fines. We buy houses as-is and take known issues into account in our offer, so tell us what you know. For permit history, contact the Town Building Department at [[nosnippet]](845) 831-7800 ext. 3322[[/nosnippet]].",
       },
       {
         question: "Is a cash sale or listing with an agent better for a Fishkill home?",
@@ -175,12 +175,12 @@ export const cityPageContent: Record<string, CityPageContent> = {
   },
 
   beacon: {
-    metaTitle: "Sell My House Fast in Beacon NY | Cash Offer Near Metro-North",
+    metaTitle: "Sell My House Fast in Beacon, NY | Cash Offer in 24 Hours",
     metaDescription:
-      "Sell your house fast in Beacon, NY. Cash Ready Homes buys as-is homes in this Dutchess River City near Metro-North and Main Street. NY attorney closing, your timeline, no realtor commissions.",
+      "Sell your house fast in Beacon, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing. No commissions.",
     h1: "Sell Your House Fast in Beacon, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Beacon, Dutchess County — a Hudson River city with Metro-North Hudson Line service and a downtown Main Street corridor shaped by arts and adaptive reuse. We are a local cash home buyer: share details about your property, receive a cash offer, and if you accept we close on your schedule with a New York real estate attorney and a title company. We buy houses as-is, including older industrial-era homes that need work, vacant properties, rentals with tenants, and estate situations. There are no realtor commissions and no fees charged by us. When listing, repairs, and showings are not realistic — whether the house is near the riverfront, Main Street, or a quieter residential block — a direct cash sale can be the simpler path.",
+      "To sell your house fast in Beacon, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Beacon as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
     sections: [
       {
         heading: "Beacon’s river city setting and housing stock",
@@ -193,7 +193,7 @@ export const cityPageContent: Record<string, CityPageContent> = {
         heading: "Metro-North, Main Street, and why certainty matters",
         paragraphs: [
           "Beacon Station on Metro-North’s Hudson Line connects the city with Grand Central Terminal and other Hudson Line stops; Dia Beacon publishes that the museum is roughly an 8–10 minute walk from the station. Main Street and nearby galleries draw visitors, but visitor traffic does not remove the friction of a traditional sale when a house needs major work, tenants are in place, or an estate needs a clean close on a fixed timeline.",
-          "Tell us about the Beacon property, review a cash offer with no obligation, and pick a closing date that works with your attorney and title company. For county-wide coverage see our Dutchess hub; for process steps see how it works. Nearby communities we also serve include Fishkill, Wappingers Falls, and Cold Spring.",
+          "Tell us about the Beacon property, review a cash offer with no obligation, and pick a closing date that works with your attorney and title company. For county-wide coverage see our Dutchess hub; for process steps see how it works. Nearby communities we also serve include Fishkill, Wappingers Falls, and Cold Spring. Homeowners who want [cash home buyers in Poughkeepsie](/sell-my-house-fast-poughkeepsie-ny) can use that city page.",
         ],
       },
     ],
@@ -376,12 +376,12 @@ export const cityPageContent: Record<string, CityPageContent> = {
   },
 
   kingston: {
-    metaTitle: "Sell My House Fast in Kingston NY | Ulster County Cash Buyers",
+    metaTitle: "Sell My House Fast in Kingston, NY | Cash Offer in 24 Hours",
     metaDescription:
-      "Sell your house fast in Kingston, NY. Cash offers for as-is Ulster County homes in Stockade, Midtown, and Rondout. NY attorney closing, your timeline, no realtor commissions.",
+      "Sell your house fast in Kingston, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing. No commissions.",
     h1: "Sell Your House Fast in Kingston, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Kingston, the Ulster County seat on the Hudson River. Share details about your property, receive a cash offer, and close on your timeline with a New York real estate attorney and title company. We buy as-is — including older Stockade and Midtown homes that need work, Rondout-area properties, vacant houses, rentals with tenants, and estate situations that may involve Ulster County Surrogate’s Court in Kingston. There are no realtor commissions and no fees charged by us. When repairs and a long listing are not practical across Uptown, Midtown, or Rondout neighborhoods, a direct cash sale can move the process forward without open houses or showings while attorney and title handle the paperwork.",
+      "To sell your house fast in Kingston, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Kingston, the Ulster County seat, as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
     sections: [
       {
         heading: "Stockade, Midtown, and Rondout",
@@ -774,6 +774,415 @@ export const cityPageContent: Record<string, CityPageContent> = {
       { href: "/sell-my-house-fast-spring-valley-ny", label: "Spring Valley" },
       { href: "/sell-my-house-fast-new-city-ny", label: "New City" },
       { href: "/sell-my-house-fast-tarrytown-ny", label: "Tarrytown" },
+    ],
+  },
+
+
+  goshen: {
+    metaTitle: "Sell My House Fast in Goshen, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell my house fast in Goshen, NY with a cash offer in 24 hours. We buy as-is, cover your closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Goshen, NY",
+    opener:
+      "To sell your house fast in Goshen, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in the Village and Town of Goshen as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Village of Goshen, Town of Goshen, and the county seat",
+        paragraphs: [
+          "Goshen is the county seat of Orange County. The Village of Goshen is the historic center, known locally for harness racing, and the Town of Goshen surrounds it. A Goshen mailing address can sit in the village or only in the town, and those are different tax bills and local offices. We buy houses in both.",
+          "Because Goshen is the county seat, Orange County land records are close at hand: deeds for Orange County property are recorded with the Orange County Clerk in Goshen. Estate sales generally go through Orange County Surrogate’s Court, also in Goshen. An executor or administrator typically needs court-issued letters before conveying estate real estate. We coordinate with estate counsel and title so those steps are handled, and we do not ask you to renovate first.",
+        ],
+      },
+      {
+        heading: "Goshen houses and common selling situations",
+        paragraphs: [
+          "Housing in and around Goshen includes older village homes near the historic center, houses in town neighborhoods outside the village, and more rural properties toward the edges of the town. Sellers contact us about houses that need repairs, vacant homes, rentals with tenants, inherited houses, and properties in probate.",
+          "You do not need to stage the house or wait through showings. We review the property, make a cash offer, and close on a date you choose through a New York attorney and title company. Nearby communities we also buy in include Middletown, Chester, and Monroe.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Goshen, NY?",
+        answer:
+          "Send us the property address by phone or form, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing, and the deed is recorded with the Orange County Clerk in Goshen. You don’t pay realtor commissions, and you don’t need to repair the house first.",
+      },
+      {
+        question: "Do you buy houses in both the Village and the Town of Goshen?",
+        answer:
+          "Yes. We buy in the Village of Goshen and in the surrounding Town of Goshen. Your tax bill shows which government the parcel is in, but either way we buy the house as-is.",
+      },
+      {
+        question: "Where is probate handled for a Goshen estate?",
+        answer:
+          "Goshen is the Orange County seat. Probate and administration for Orange County generally go through Orange County Surrogate’s Court in Goshen. Fiduciaries typically need court-issued letters before selling estate real estate. We coordinate with estate counsel and title.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes on a Goshen sale?",
+        answer:
+          "Yes. We cover the seller’s closing costs. If you are behind on property taxes, those back taxes are paid off from the sale at closing. Tell us what you owe so the payoff can be included.",
+      },
+      {
+        question: "Can I sell a Goshen house that needs repairs or has tenants?",
+        answer:
+          "Yes. We buy Goshen houses as-is, including homes that need repairs, vacant houses, and rentals with tenants still living there. You do not have to renovate or move tenants out before contacting us.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+      { href: "/situations/probate", label: "Probate house sale" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-middletown-ny", label: "Middletown" },
+      { href: "/sell-my-house-fast-chester-ny", label: "Chester" },
+      { href: "/sell-my-house-fast-monroe-ny", label: "Monroe" },
+      { href: "/sell-my-house-fast-warwick-ny", label: "Warwick" },
+    ],
+  },
+
+  irvington: {
+    metaTitle: "Sell Your House Fast in Irvington, NY | 24-Hour Cash Offer",
+    metaDescription:
+      "Sell my house fast in Irvington, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Irvington, NY",
+    opener:
+      "To sell your house fast in Irvington, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in this Westchester river village as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Irvington’s river-village setting",
+        paragraphs: [
+          "Irvington is a village on the Hudson River in Westchester County, between Dobbs Ferry and Tarrytown. It is known for historic homes and a village center near the Metro-North Hudson Line. Older houses can carry repair needs that make a traditional listing slower, especially when the owner wants a set closing date.",
+          "We buy Irvington houses as-is. That includes older homes that need work, vacant houses, rentals with tenants, and inherited property. You do not need to update the house to compete with renovated listings before we make an offer.",
+        ],
+      },
+      {
+        heading: "Westchester recording, probate, and closing",
+        paragraphs: [
+          "Deeds for Westchester County property are recorded with the Westchester County Clerk. Probate and administration for Westchester estates generally go through Westchester County Surrogate’s Court in White Plains. An executor or administrator typically needs court-issued letters before conveying estate real estate.",
+          "A cash sale still closes through a New York attorney and a title company. We cover the seller’s closing costs, and back property taxes are paid off from the sale at closing. Nearby villages we also buy in include Dobbs Ferry, Tarrytown, and Hastings-on-Hudson.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Irvington, NY?",
+        answer:
+          "Send us the Irvington property address, review the cash offer we make within 24 hours, and choose a closing date between 7 and 30 days out. A New York attorney and title company handle the closing. You don’t pay realtor commissions, and you don’t need to repair or clean the house first.",
+      },
+      {
+        question: "Do you buy older historic homes in Irvington as-is?",
+        answer:
+          "Yes. Irvington has many older and historic homes. We buy them as-is, so you do not need to restore original details or complete repairs before selling to us.",
+      },
+      {
+        question: "Where does probate happen for an Irvington estate?",
+        answer:
+          "Irvington is in Westchester County. Probate and administration generally go through Westchester County Surrogate’s Court in White Plains. Fiduciaries typically need court-issued letters before conveying estate real estate. We coordinate with estate counsel and title.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Irvington?",
+        answer:
+          "Yes. We cover the seller’s closing costs. If property taxes are behind, those back taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-westchester-county-ny", label: "Westchester County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+      { href: "/situations/probate", label: "Probate house sale" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-dobbs-ferry-ny", label: "Dobbs Ferry" },
+      { href: "/sell-my-house-fast-tarrytown-ny", label: "Tarrytown" },
+      { href: "/sell-my-house-fast-hastings-on-hudson-ny", label: "Hastings-on-Hudson" },
+    ],
+  },
+
+  "dobbs-ferry": {
+    metaTitle: "Sell My House Fast in Dobbs Ferry, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Dobbs Ferry, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Dobbs Ferry, NY",
+    opener:
+      "To sell your house fast in Dobbs Ferry, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in this Westchester river village as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Village of Dobbs Ferry and the Town of Greenburgh",
+        paragraphs: [
+          "Dobbs Ferry is a village in Westchester County, on the east bank of the Hudson River. The village is located in, and is part of, the Town of Greenburgh. Village residents deal with village government at Village Hall, while town, county, and school taxes are separate items on a property tax bill. A Dobbs Ferry mailing address does not by itself tell a buyer which taxes are open, so we review the tax situation with title before closing.",
+          "The village has a walkable downtown, a waterfront park, and residential streets climbing up from the river. Metro-North’s Hudson Line stops in Dobbs Ferry. Neighboring villages include Hastings-on-Hudson to the south and Irvington to the north, with Ardsley inland.",
+        ],
+      },
+      {
+        heading: "Local housing and selling situations",
+        paragraphs: [
+          "Dobbs Ferry housing includes older village houses, homes on the hillside streets above the downtown, and some multi-family properties. Sellers contact us when a house needs repairs, when it is vacant, when tenants are in place, or when an inherited home has to be sold while the estate is open.",
+          "We buy those houses as-is. You do not need to renovate, stage, or hold open houses. After you accept a cash offer, you choose the closing date, and a New York attorney and title company handle the paperwork.",
+        ],
+      },
+      {
+        heading: "County clerk, Surrogate’s Court, and village taxes",
+        paragraphs: [
+          "Deeds for Westchester County property, including Dobbs Ferry, are recorded with the Westchester County Clerk. Probate and administration generally go through Westchester County Surrogate’s Court in White Plains. Fiduciaries typically need Letters Testamentary or Letters of Administration before conveying estate real estate.",
+          "The Dobbs Ferry Village Clerk’s office handles village tax records and collection of village taxes. If village, town, county, or school taxes are behind, tell us. Back property taxes are paid off from the sale at closing, and we cover the seller’s closing costs.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Dobbs Ferry, NY?",
+        answer:
+          "Send us the property address, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing. You don’t pay realtor commissions, and you don’t need to repair the house first.",
+      },
+      {
+        question: "Is Dobbs Ferry part of the Town of Greenburgh?",
+        answer:
+          "Yes. The Village of Dobbs Ferry is located in the Town of Greenburgh in Westchester County. Village and town taxes are separate, and we buy houses in the village either way.",
+      },
+      {
+        question: "Where is probate handled for a Dobbs Ferry estate?",
+        answer:
+          "Dobbs Ferry is in Westchester County, so probate and administration generally go through Westchester County Surrogate’s Court in White Plains. The fiduciary typically needs court-issued letters before selling estate real estate.",
+      },
+      {
+        question: "Can I sell a Dobbs Ferry house with unpaid village taxes?",
+        answer:
+          "Yes. The Village Clerk’s office handles village tax records and collection. If you are behind on property taxes, those back taxes are paid off from the sale at closing. Tell us what you owe so the payoff can be included.",
+      },
+      {
+        question: "Do you buy Dobbs Ferry houses that need repairs?",
+        answer:
+          "Yes. We buy Dobbs Ferry houses as-is, including older homes that need work, vacant houses, and rentals with tenants. You do not need to renovate before closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-westchester-county-ny", label: "Westchester County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+      { href: "/situations/vacant-house", label: "Sell a vacant house" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-irvington-ny", label: "Irvington" },
+      { href: "/sell-my-house-fast-hastings-on-hudson-ny", label: "Hastings-on-Hudson" },
+      { href: "/sell-my-house-fast-tarrytown-ny", label: "Tarrytown" },
+    ],
+  },
+
+  cornwall: {
+    metaTitle: "Sell My House Fast in Cornwall, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Cornwall, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Cornwall, NY",
+    opener:
+      "To sell your house fast in Cornwall, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in the Town of Cornwall and the Village of Cornwall-on-Hudson as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Town of Cornwall and Cornwall-on-Hudson",
+        paragraphs: [
+          "Cornwall is a town in Orange County on the west bank of the Hudson River, with mountain views toward Storm King. The Village of Cornwall-on-Hudson is a separate riverfront village inside the town. A Cornwall mailing address can be in the village or only in the town, and zoning, village taxes, and local offices follow that line.",
+          "Nearby places include Newburgh to the north, Highland Falls to the south, and Mountainville, where Storm King Art Center is located. The riverfront village and the inland parts of the town are different settings, and a sale can involve an older house, a vacant house, or a home an owner no longer uses regularly. We buy houses across the town and the village.",
+        ],
+      },
+      {
+        heading: "Cornwall housing and selling situations",
+        paragraphs: [
+          "The town mixes village streets near the river with more rural and suburban roads inland. Some houses are older and need system or exterior work before they would show well on the open market. Other sellers are dealing with a vacant house, an inherited property, or a home that has been a seasonal or second residence.",
+          "We buy Cornwall houses as-is, including homes that need repairs, vacant properties, and inherited houses. You do not need to clean out or renovate before we make a cash offer.",
+        ],
+      },
+      {
+        heading: "Orange County Clerk and Surrogate’s Court",
+        paragraphs: [
+          "Orange County’s county seat is Goshen. Deeds for Cornwall property are recorded with the Orange County Clerk in Goshen. Probate and administration for Orange County estates generally go through Orange County Surrogate’s Court in Goshen. Fiduciaries typically need court-issued letters before conveying estate real estate.",
+          "Town and village tax bills are separate when a house is inside Cornwall-on-Hudson. If property taxes are behind, those back taxes are paid off from the sale at closing. We cover the seller’s closing costs, and a New York attorney and title company handle the closing.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Cornwall, NY?",
+        answer:
+          "Send us the property address, review the cash offer we make within 24 hours, and choose a closing date between 7 and 30 days out. A New York attorney and title company handle the closing, and the deed is recorded with the Orange County Clerk in Goshen.",
+      },
+      {
+        question: "Do you buy in both the Town of Cornwall and Cornwall-on-Hudson?",
+        answer:
+          "Yes. We buy houses in the Town of Cornwall and in the Village of Cornwall-on-Hudson. Your tax bill shows whether the parcel is in the village.",
+      },
+      {
+        question: "Where is probate handled for a Cornwall estate?",
+        answer:
+          "Cornwall is in Orange County. Probate and administration generally go through Orange County Surrogate’s Court in Goshen, the county seat. Fiduciaries typically need court-issued letters before selling estate real estate.",
+      },
+      {
+        question: "Can I sell a Cornwall house that needs repairs or is vacant?",
+        answer:
+          "Yes. We buy Cornwall houses as-is, including homes that need repairs and houses that are vacant. You do not need to renovate or clean out the property first.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Cornwall?",
+        answer:
+          "Yes. We cover the seller’s closing costs. If you are behind on property taxes, those back taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/vacant-house", label: "Sell a vacant house" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-newburgh-ny", label: "Newburgh" },
+      { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
+      { href: "/sell-my-house-fast-monroe-ny", label: "Monroe" },
+    ],
+  },
+
+  "port-jervis": {
+    metaTitle: "Sell My House Fast in Port Jervis, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Port Jervis, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Port Jervis, NY",
+    opener:
+      "To sell your house fast in Port Jervis, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in the City of Port Jervis as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Port Jervis at the tri-state corner",
+        paragraphs: [
+          "Port Jervis is a city in Orange County at the junction of New York, New Jersey, and Pennsylvania, along the Delaware River. It is the western end of Orange County, well away from the Hudson River cities on the county’s east side. Nearby communities across the state lines include Matamoras, Pennsylvania, and communities in New Jersey.",
+          "Because Port Jervis is its own city, city taxes are part of the local tax picture along with county and school taxes. We buy houses throughout the city.",
+        ],
+      },
+      {
+        heading: "Port Jervis housing and selling situations",
+        paragraphs: [
+          "The city has older houses and multi-family buildings, plus residential streets away from the downtown. Sellers contact us about houses that need repairs, vacant properties, rentals with tenants, and inherited homes. Distance from other Orange County centers can make repeated showings harder to manage, especially for an owner who no longer lives in the city.",
+          "We buy Port Jervis houses as-is. You do not need to repair, stage, or clear the house before closing. After you accept a cash offer, you pick the closing date.",
+        ],
+      },
+      {
+        heading: "Orange County recording and probate",
+        paragraphs: [
+          "Port Jervis is its own city, but deeds are still recorded at the county level. Even though Port Jervis sits at the edge of the state, it is in Orange County. Deeds are recorded with the Orange County Clerk in Goshen, the county seat. Probate and administration generally go through Orange County Surrogate’s Court in Goshen. An executor or administrator typically needs court-issued letters before conveying estate real estate.",
+          "A New York attorney and title company handle the closing. We cover the seller’s closing costs. If city, county, or school taxes are behind, those back taxes are paid off from the sale at closing.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Port Jervis, NY?",
+        answer:
+          "Send us the property address, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing. The deed is recorded with the Orange County Clerk in Goshen.",
+      },
+      {
+        question: "Do you buy houses in Port Jervis even though it is far west in Orange County?",
+        answer:
+          "Yes. Port Jervis is in Orange County, and Orange County is in our service area. We buy houses in the city as-is.",
+      },
+      {
+        question: "Where is probate handled for a Port Jervis estate?",
+        answer:
+          "Port Jervis is in Orange County, so probate and administration generally go through Orange County Surrogate’s Court in Goshen. Fiduciaries typically need court-issued letters before selling estate real estate.",
+      },
+      {
+        question: "Can I sell a Port Jervis multi-family or tenant-occupied house?",
+        answer:
+          "Yes. We buy single-family and multi-family properties in Port Jervis, including rentals with tenants still living there. You do not have to finish an eviction before contacting us.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Port Jervis?",
+        answer:
+          "Yes. We cover the seller’s closing costs. If you are behind on property taxes, those back taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/bad-tenants", label: "Sell with tenants in place" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-middletown-ny", label: "Middletown" },
+      { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
+      { href: "/sell-my-house-fast-warwick-ny", label: "Warwick" },
+    ],
+  },
+
+  warwick: {
+    metaTitle: "Sell My House Fast in Warwick, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Warwick, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Warwick, NY",
+    opener:
+      "To sell your house fast in Warwick, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in the Village and Town of Warwick as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below, and a New York attorney and title company handle the closing.",
+    sections: [
+      {
+        heading: "Village of Warwick and the surrounding town",
+        paragraphs: [
+          "Warwick is in southwestern Orange County. The Village of Warwick has a Main Street known for local shops, and the wider area is known for apple orchards and farms. The Town of Warwick surrounds the village and is a larger area, so a Warwick mailing address may be inside the village or in the town outside it.",
+          "Nearby communities include Florida, Greenwood Lake, and Chester. The village is centered on Main Street, and the town outside the village includes farmland, apple orchards, and houses on larger lots. If a Warwick property includes a barn, extra acreage, or outbuildings that need work, we still buy it as-is and do not ask you to prepare the land for showings. We buy houses in the Village of Warwick and in the Town of Warwick.",
+        ],
+      },
+      {
+        heading: "Warwick housing and selling situations",
+        paragraphs: [
+          "Housing ranges from village homes near Main Street to houses on larger town lots and rural roads. Some properties include older farmhouses or outbuildings that need work. Warwick sellers who live elsewhere, including owners of a house used only part of the year, can still request a cash offer without traveling back for repeated showings. Sellers also contact us about vacant houses, inherited property, and homes that would need repairs before a traditional listing.",
+          "We buy Warwick houses as-is. You do not need to repair the house, clear outbuildings, or prepare it for showings. After you accept a cash offer, you choose the closing date.",
+        ],
+      },
+      {
+        heading: "Orange County clerk, probate, and taxes",
+        paragraphs: [
+          "Warwick is in Orange County. Deeds are recorded with the Orange County Clerk in Goshen. Probate and administration generally go through Orange County Surrogate’s Court in Goshen. Fiduciaries typically need court-issued letters before conveying estate real estate.",
+          "Village property taxes are separate from town taxes when the house is inside the Village of Warwick. If property taxes are behind, those back taxes are paid off from the sale at closing. We cover the seller’s closing costs, and a New York attorney and title company handle the closing.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Warwick, NY?",
+        answer:
+          "Send us the property address, review the cash offer we make within 24 hours, and choose a closing date between 7 and 30 days out. A New York attorney and title company handle the closing, and the deed is recorded with the Orange County Clerk in Goshen.",
+      },
+      {
+        question: "Do you buy houses in both the Village and the Town of Warwick?",
+        answer:
+          "Yes. We buy in the Village of Warwick and in the surrounding Town of Warwick, including houses outside the village. We buy them as-is.",
+      },
+      {
+        question: "Where is probate handled for a Warwick estate?",
+        answer:
+          "Warwick is in Orange County. Probate and administration generally go through Orange County Surrogate’s Court in Goshen. Fiduciaries typically need court-issued letters before selling estate real estate.",
+      },
+      {
+        question: "Can I sell a Warwick farmhouse or a house that needs repairs?",
+        answer:
+          "Yes. We buy Warwick houses as-is, including older farmhouses and homes that need repairs. You do not need to renovate before closing.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Warwick?",
+        answer:
+          "Yes. We cover the seller’s closing costs. If you are behind on property taxes, those back taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+      { href: "/situations/inherited-property", label: "Sell an inherited house" },
+      { href: "/situations/vacant-house", label: "Sell a vacant house" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
+      { href: "/sell-my-house-fast-chester-ny", label: "Chester" },
+      { href: "/sell-my-house-fast-monroe-ny", label: "Monroe" },
     ],
   },
 

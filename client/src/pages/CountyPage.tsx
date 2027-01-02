@@ -12,6 +12,7 @@ import LeadForm from "@/components/LeadForm";
 import { getCountyBySlug } from "@/data/locations";
 import { getCountyPageContent } from "@/data/countyPages";
 import LinkedText from "@/components/LinkedText";
+import { FaqAnswer, faqAnswerForSchema } from "@/components/FaqAnswer";
 
 const PHONE = "(929) 356-5144";
 const PHONE_HREF = "tel:+19293565144";
@@ -89,7 +90,7 @@ export default function CountyPage({ countySlug }: { countySlug?: string } = {})
           description,
         },
       },
-      faqPageNode(faqItems),
+      faqPageNode(faqItems.map((item) => ({ ...item, answer: faqAnswerForSchema(item.answer) }))),
     ],
   };
 
@@ -328,7 +329,7 @@ export default function CountyPage({ countySlug }: { countySlug?: string } = {})
             {faqItems.map((item) => (
               <div key={item.question} className="rounded-2xl border border-gray-100 bg-white p-6">
                 <h3 className="text-[#1a3d1a] font-bold text-lg mb-2">{item.question}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.answer}</p>
+                <p className="text-gray-600 text-sm leading-relaxed"><FaqAnswer text={item.answer} /></p>
               </div>
             ))}
           </div>

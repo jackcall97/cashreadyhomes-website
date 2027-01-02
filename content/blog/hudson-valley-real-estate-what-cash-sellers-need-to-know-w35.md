@@ -55,7 +55,7 @@ A cash sale is rarely just about convenience; often, it is a practical lifeline 
 
 ## Streamlining Your Next Steps
 
-Selling your home does not have to be an uphill battle filled with endless showings, agent commissions, and repair estimates. Whether your property is located in Poughkeepsie, Newburgh, Kingston, or anywhere else across the region, understanding your options puts you back in control.
+Selling your home does not have to be an uphill battle filled with endless showings, agent commissions, and repair estimates. Whether your property is located in [Poughkeepsie](/sell-my-house-fast-poughkeepsie-ny), Newburgh, Kingston, or anywhere else across the region, understanding your options puts you back in control.
 
 Working with an experienced, local professional team like **Cash Ready Homes Hudson Valley** ensures that you receive a fair assessment and a seamless closing process tailored entirely around your needs.
 

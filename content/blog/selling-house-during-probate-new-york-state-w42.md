@@ -23,7 +23,7 @@ Depending on whether the deceased left a valid will (testate) or died without on
 
 ## Step 1: File the Probate Petition with the Surrogate's Court
 
-The formal process begins in the county where the decedent resided at the time of death. For instance, if your relative lived in Poughkeepsie, you will deal with the Dutchess County Surrogate's Court; if they lived in White Plains, it will be Westchester County. 
+The formal process begins in the county where the decedent resided at the time of death. For instance, if your relative lived in [Poughkeepsie](/sell-my-house-fast-poughkeepsie-ny), you will deal with the Dutchess County Surrogate's Court; if they lived in White Plains, it will be Westchester County. 
 
 The named executor must file a probate petition along with the original death certificate, the original will (if applicable), and a list of heirs and beneficiaries. Once reviewed, the court issues Letters Testamentary (or Letters of Administration if there is no will), which officially grants you the legal authority to take control of and sell the estate assets.
 

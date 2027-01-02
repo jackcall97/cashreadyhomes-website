@@ -141,7 +141,7 @@ const situations: Record<string, SituationData> = {
     heroSubheadline: "We buy fire-damaged properties throughout the Hudson Valley. No repairs required. Get a fair cash offer and move forward.",
     metaTitle: "Sell Fire Damaged House in Hudson Valley NY | Cash Ready Homes",
     metaDescription: "Have a fire-damaged house in Westchester, Dutchess, Orange or Ulster County? Cash Ready Homes buys fire-damaged properties as-is. Fast cash offer.",
-    intro: "Dealing with a fire-damaged property is stressful and complicated. Traditional buyers and their mortgage lenders typically won't finance a fire-damaged home, which severely limits your options. Cash buyers are often the best solution.",
+    intro: "If you have a fire-damaged house in the Hudson Valley, NY, dealing with it is stressful and complicated. Traditional buyers and their mortgage lenders typically won't finance a fire-damaged home, which severely limits your options. Cash buyers are often the best solution for Hudson Valley, NY homeowners.",
     bodyParagraphs: [
       "Cash Ready Homes Hudson Valley purchases fire-damaged properties regularly. We understand the unique challenges of these situations — insurance claims, structural assessments, and the emotional toll of dealing with a damaged home.",
       "We buy fire-damaged properties in any condition, from minor smoke damage to total losses. You don't need to make any repairs or clean up any debris. We purchase the property exactly as it is.",

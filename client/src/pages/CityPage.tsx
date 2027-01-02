@@ -7,6 +7,7 @@ import LeadForm from "@/components/LeadForm";
 import { getCityBySlug } from "@/data/locations";
 import { getCityPageContent } from "@/data/cityPages";
 import LinkedText from "@/components/LinkedText";
+import { FaqAnswer, faqAnswerForSchema } from "@/components/FaqAnswer";
 
 const PHONE = "(929) 356-5144";
 const PHONE_HREF = "tel:+19293565144";
@@ -57,7 +58,9 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
       },
     ];
 
-  const schema = businessWithFaqGraph(faqItems);
+  const schema = businessWithFaqGraph(
+    faqItems.map((item) => ({ ...item, answer: faqAnswerForSchema(item.answer) })),
+  );
 
   return (
     <SiteLayout>
@@ -177,6 +180,15 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
                   , we buy there as well, with the same cash offer and closing process.
                 </p>
               )}
+              {slug === "wappingers-falls" && (
+                <p>
+                  North of the village, Poughkeepsie is the Dutchess County seat. If you need to{" "}
+                  <Link href="/sell-my-house-fast-poughkeepsie-ny" className="text-[#1a3d1a] font-semibold underline-offset-2 hover:text-[#F5C518] hover:underline">
+                    sell your house fast in Poughkeepsie
+                  </Link>
+                  , that page covers both the City and the Town of Poughkeepsie.
+                </p>
+              )}
               {slug === "hyde-park" && (
                 <p>
                   We also buy elsewhere in Dutchess County. If you need to{" "}
@@ -184,6 +196,15 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
                     sell a house in Fishkill
                   </Link>
                   , farther south along Route 9 and I-84, that town-and-village page explains the cash sale process there.
+                </p>
+              )}
+              {slug === "hyde-park" && (
+                <p>
+                  Hyde Park sits just north of Poughkeepsie along Route 9. If you need to{" "}
+                  <Link href="/sell-my-house-fast-poughkeepsie-ny" className="text-[#1a3d1a] font-semibold underline-offset-2 hover:text-[#F5C518] hover:underline">
+                    sell your house fast in Poughkeepsie
+                  </Link>
+                  , we buy in both the City and the Town.
                 </p>
               )}
               {city.nearbyTowns && city.nearbyTowns.length > 0 && (
@@ -261,7 +282,7 @@ export default function CityPage({ citySlug }: { citySlug?: string } = {}) {
             {faqItems.map((item) => (
               <div key={item.question} className="rounded-2xl border border-gray-100 p-6">
                 <h3 className="text-[#1a3d1a] font-bold text-lg mb-2">{item.question}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.answer}</p>
+                <p className="text-gray-600 text-sm leading-relaxed"><FaqAnswer text={item.answer} /></p>
               </div>
             ))}
           </div>

@@ -348,7 +348,11 @@ export default function Home() {
                 Locally Owned & Operated in the Hudson Valley
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Cash Ready Homes Hudson Valley is a locally owned real estate investment company serving homeowners across Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties. We are not a national chain — we are your neighbors.
+                Cash Ready Homes Hudson Valley is a locally owned real estate investment company serving homeowners across Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties. We are not a national chain — we are your neighbors. In Dutchess County, see how to{" "}
+                <Link href="/sell-my-house-fast-poughkeepsie-ny" className="text-[#1a3d1a] font-semibold underline underline-offset-2 hover:text-[#F5C518]">
+                  sell your house fast in Poughkeepsie
+                </Link>
+                .
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We specialize in buying houses quickly and fairly, especially in challenging situations like foreclosure, probate, inherited properties, divorce, and distressed conditions. Our mission is simple: make selling your house as easy and stress-free as possible.

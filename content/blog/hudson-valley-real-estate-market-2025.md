@@ -31,7 +31,7 @@ The Hudson Valley continues to attract buyers from New York City and beyond, dra
 Westchester remains one of the most expensive markets in the Hudson Valley, with median home prices well above $600,000. The county's proximity to New York City and excellent school districts continue to support strong demand.
 
 **Dutchess County**
-Dutchess has seen significant appreciation, particularly in areas like Rhinebeck, Red Hook, and the City of Poughkeepsie. The county offers a mix of rural charm and urban amenities.
+Dutchess has seen significant appreciation, particularly in areas like Rhinebeck, Red Hook, and the City of [Poughkeepsie](/sell-my-house-fast-poughkeepsie-ny). The county offers a mix of rural charm and urban amenities.
 
 **Orange County**
 Orange County offers some of the most affordable options in the Hudson Valley, with median prices significantly below Westchester and Dutchess. Newburgh and Middletown are seeing increased investor activity.
