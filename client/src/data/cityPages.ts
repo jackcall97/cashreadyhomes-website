@@ -309,12 +309,12 @@ export const cityPageContent: Record<string, CityPageContent> = {
   },
 
   middletown: {
-    metaTitle: "Sell My House Fast in Middletown NY | Orange County Cash Offer",
+    metaTitle: "Sell My House Fast in Middletown, NY | Cash Offer in 24 Hours",
     metaDescription:
-      "Sell your house fast in Middletown, NY. Cash Ready Homes buys as-is Orange County homes near NY 17 and I-84. NY attorney closing, seller timeline, no realtor commissions.",
+      "Sell your house fast in Middletown, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing. No commissions.",
     h1: "Sell Your House Fast in Middletown, NY",
     opener:
-      "Cash Ready Homes Hudson Valley buys houses for cash in Middletown, Orange County — a north-central Orange County city near the junction of New York Route 17 and Interstate 84. We are a local cash home buyer: tell us about your property, receive a cash offer, and close on your timeline with a New York real estate attorney and title company. We buy as-is, including houses that need repairs, vacant homes, rentals with tenants, and estate properties tied to Orange County Surrogate’s Court processes when letters are required. There are no realtor commissions and no fees charged by us. When a traditional listing would require costly fixes or months of uncertainty, a direct cash sale can simplify the exit on a schedule you choose.",
+      "To sell your house fast in Middletown, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Middletown, Orange County, as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. We are a local cash home buyer: tell us about your property, receive a cash offer, and close on your timeline with a New York real estate attorney and title company. We buy as-is, including houses that need repairs, vacant homes, rentals with tenants, and estate properties tied to Orange County Surrogate’s Court processes when letters are required. There are no realtor commissions and no fees charged by us. When a traditional listing would require costly fixes or months of uncertainty, a direct cash sale can simplify the exit on a schedule you choose.",
     sections: [
       {
         heading: "Middletown’s location and housing mix",
@@ -1183,6 +1183,133 @@ export const cityPageContent: Record<string, CityPageContent> = {
       { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
       { href: "/sell-my-house-fast-chester-ny", label: "Chester" },
       { href: "/sell-my-house-fast-monroe-ny", label: "Monroe" },
+    ],
+  },
+
+
+  monroe: {
+    metaTitle: "Sell My House Fast in Monroe, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Monroe, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Monroe, NY",
+    opener:
+      "To sell your house fast in Monroe, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Monroe, Orange County, as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below.",
+    sections: [
+      {
+        heading: "Monroe in southeastern Orange County",
+        paragraphs: [
+          "Monroe is a town in southeastern Orange County with access to I-87. Nearby communities include Harriman, Tuxedo, and Chester. We buy houses in Monroe as-is, including homes that need repairs, vacant houses, and inherited properties.",
+          "Orange County deeds are recorded with the Orange County Clerk in Goshen, and probate generally goes through Orange County Surrogate’s Court in Goshen.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Monroe, NY?",
+        answer: "Send us the property address, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing.",
+      },
+      {
+        question: "Do you buy Monroe houses that need repairs?",
+        answer: "Yes. We buy Monroe houses as-is. You do not need to renovate before closing.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Monroe?",
+        answer: "Yes. We cover the seller’s closing costs. Back property taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-chester-ny", label: "Chester" },
+      { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
+      { href: "/sell-my-house-fast-warwick-ny", label: "Warwick" },
+    ],
+  },
+
+  chester: {
+    metaTitle: "Sell My House Fast in Chester, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Chester, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Chester, NY",
+    opener:
+      "To sell your house fast in Chester, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Chester, Orange County, as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below.",
+    sections: [
+      {
+        heading: "Chester village and town",
+        paragraphs: [
+          "Chester is a town in Orange County with a village center and access to I-87 and Route 17. Nearby communities include Monroe, Goshen, and Warwick. We buy Chester houses as-is.",
+          "Deeds are recorded with the Orange County Clerk in Goshen. Probate generally goes through Orange County Surrogate’s Court in Goshen.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Chester, NY?",
+        answer: "Send us the property address, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing.",
+      },
+      {
+        question: "Do you buy Chester houses as-is?",
+        answer: "Yes. We buy Chester houses in any condition. You do not need to repair the house before selling to us.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Chester?",
+        answer: "Yes. We cover the seller’s closing costs. Back property taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-orange-county-ny", label: "Orange County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-monroe-ny", label: "Monroe" },
+      { href: "/sell-my-house-fast-goshen-ny", label: "Goshen" },
+      { href: "/sell-my-house-fast-warwick-ny", label: "Warwick" },
+    ],
+  },
+
+  millbrook: {
+    metaTitle: "Sell My House Fast in Millbrook, NY | Cash Offer in 24 Hours",
+    metaDescription:
+      "Sell your house fast in Millbrook, NY with a cash offer in 24 hours. We buy as-is, cover closing costs, and pay off back taxes at closing.",
+    h1: "Sell Your House Fast in Millbrook, NY",
+    opener:
+      "To sell your house fast in Millbrook, NY, send us the address: Cash Ready Homes Hudson Valley buys houses for cash in Millbrook, Dutchess County, as-is, gives you a cash offer within 24 hours, and closes in 7 to 30 days on the date you choose. There are no realtor commissions, we cover the seller’s closing costs, and we pay off back property taxes from the sale at closing. Call (929) 356-5144 or use the form below.",
+    sections: [
+      {
+        heading: "Millbrook in Dutchess County",
+        paragraphs: [
+          "Millbrook is a village in Dutchess County, known for horse country and a small downtown. Nearby communities include Amenia, Stanfordville, and Pine Plains. We buy Millbrook houses as-is, including older homes and inherited properties.",
+          "Dutchess County deeds are recorded with the Dutchess County Clerk in Poughkeepsie. Probate generally goes through Dutchess County Surrogate’s Court in Poughkeepsie.",
+        ],
+      },
+    ],
+    faqItems: [
+      {
+        question: "How do I sell my house fast in Millbrook, NY?",
+        answer: "Send us the property address, review the cash offer we make within 24 hours, and pick a closing date between 7 and 30 days out. A New York attorney and title company handle the closing.",
+      },
+      {
+        question: "Do you buy Millbrook houses that need repairs?",
+        answer: "Yes. We buy Millbrook houses as-is. You do not need to renovate before closing.",
+      },
+      {
+        question: "Do you cover closing costs and back taxes in Millbrook?",
+        answer: "Yes. We cover the seller’s closing costs. Back property taxes are paid off from the sale at closing.",
+      },
+    ],
+    internalLinks: [
+      { href: "/sell-my-house-fast-dutchess-county-ny", label: "Dutchess County cash home buyers" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/situations/as-is", label: "Sell as-is" },
+    ],
+    nearbyCityLinks: [
+      { href: "/sell-my-house-fast-poughkeepsie-ny", label: "Poughkeepsie" },
+      { href: "/sell-my-house-fast-rhinebeck-ny", label: "Rhinebeck" },
+      { href: "/sell-my-house-fast-red-hook-ny", label: "Red Hook" },
     ],
   },
 

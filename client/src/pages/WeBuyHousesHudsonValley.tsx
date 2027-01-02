@@ -38,6 +38,10 @@ const faqItems = [
     answer: "We help homeowners in a wide range of situations: facing foreclosure, going through divorce, dealing with an inherited property or probate estate, problem tenants in rental properties, behind on taxes, fire or water damage, job relocation, or simply wanting to sell quickly without the hassle of the traditional market.",
   },
   {
+    question: "How does selling to a cash home buyer compare with listing with an agent?",
+    answer: "Listing with an agent can bring a higher price if the house is in good shape and you have time for repairs, showings, and a financed buyer. A cash sale is usually the simpler choice when you need a set closing date, the house needs repairs, or the property is vacant, inherited, or occupied by tenants. With us there are no realtor commissions, we cover the seller’s closing costs, and back property taxes are paid off from the sale at closing. We make a cash offer within 24 hours, and you can compare it with a listing.",
+  },
+  {
     question: "Which areas of the Hudson Valley do you buy houses in?",
     answer: "We buy houses throughout all six Hudson Valley counties: Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster. This includes every city, town, and village in these counties — from Yonkers and White Plains in the south to Kingston and Woodstock in the north.",
   },
@@ -95,7 +99,19 @@ export default function WeBuyHousesHudsonValley() {
         </div>
       </section>
 
+
+      {/* Answer block */}
+      <section className="py-16 bg-white">
+        <div className="container max-w-3xl mx-auto">
+          <h2 className="text-[#1a3d1a] font-black text-3xl mb-4">Who buys houses for cash in the Hudson Valley?</h2>
+          <p className="text-gray-600 leading-relaxed text-lg">
+            Cash Ready Homes Hudson Valley buys houses for cash in Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties. We buy houses as-is, make a cash offer within 24 hours, and close in 7 to 30 days on a date the seller chooses. There are no realtor commissions, we cover the seller’s closing costs, and back property taxes are paid off from the sale at closing. A New York attorney and title company handle the closing. Call (929) 356-5144.
+          </p>
+        </div>
+      </section>
+
       {/* Why Cash Ready Homes */}
+
       <section className="py-20 bg-white">
         <div className="container max-w-4xl mx-auto">
           <div className="text-center mb-12">

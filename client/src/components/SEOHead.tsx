@@ -69,6 +69,14 @@ export function businessEntity() {
       addressCountry: "US",
     },
     sameAs: [...SAME_AS],
+    knowsAbout: [
+      "Cash home buying",
+      "Selling a house as-is",
+      "Inherited property sales",
+      "Probate property sales",
+      "Foreclosure alternatives",
+      "Selling a fire-damaged house",
+    ],
   };
 }
 

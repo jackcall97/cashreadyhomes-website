@@ -160,7 +160,19 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* ===== ANSWER BLOCK ===== */}
+      <section className="py-16 bg-white">
+        <div className="container max-w-3xl mx-auto">
+          <h2 className="text-[#1a3d1a] font-black text-3xl mb-4">Who buys houses for cash in the Hudson Valley?</h2>
+          <p className="text-gray-600 leading-relaxed text-lg">
+            Cash Ready Homes Hudson Valley buys houses for cash in Westchester, Dutchess, Orange, Putnam, Rockland, and Ulster Counties. We buy houses as-is, make a cash offer within 24 hours, and close in 7 to 30 days on a date the seller chooses. There are no realtor commissions, we cover the seller’s closing costs, and back property taxes are paid off from the sale at closing. A New York attorney and title company handle the closing. Call (929) 356-5144.
+          </p>
+        </div>
+      </section>
+
       {/* ===== HOW IT WORKS ===== */}
+
       <section className="py-20 bg-white">
         <div className="container">
           <div className="text-center mb-14">
